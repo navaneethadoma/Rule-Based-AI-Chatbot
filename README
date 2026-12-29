@@ -1,0 +1,52 @@
+# Rule-Based AI Chatbot
+
+## Project Description
+This project is a simple rule-based chatbot developed using Python. It interacts with users through predefined questions and responses.
+
+## Objective
+To understand basic chatbot development using Python concepts such as dictionaries, loops, conditional statements, and string methods.
+
+## Technologies Used
+- Python
+- Visual Studio Code
+
+## Features
+- Accepts continuous user input.
+- Converts input into lowercase.
+- Removes unnecessary leading and trailing spaces.
+- Uses a dictionary to store predefined responses.
+- Handles unknown messages with a default response.
+- Exits when the user types `bye`.
+
+## How to Run
+1. Install Python.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run:
+
+```bash
+python chatbot.py
+```
+
+## Sample Interaction
+
+```text
+Bot: Hello! Welcome to my chatbot.
+Bot: Type 'bye' to exit.
+You: hi
+Bot: Hello!
+You: how are you
+Bot: I am fine!
+You: hmm
+Bot: Sorry, I don't understand.
+You: bye
+Bot: Goodbye! Have a nice day!
+```
+
+## Concepts Learned
+- Python input and output
+- Dictionaries
+- While loops
+- If-else conditions
+- String methods
+- Basic debugging
